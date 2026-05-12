@@ -1,0 +1,133 @@
+export default function AthleteOS() {
+  const features = [
+    {
+      title: "AI WOD Generator",
+      desc: "Generate personalized CrossFit and sports workouts based on goals, recovery, and available equipment.",
+    },
+    {
+      title: "Recovery Tracking",
+      desc: "Track sleep, fatigue, hydration, soreness, and stress levels.",
+    },
+    {
+      title: "Budget Meal Planner",
+      desc: "Create healthy meal plans based on budget, calories, and athlete goals.",
+    },
+    {
+      title: "Smart Scheduling",
+      desc: "Balance training, studying, work, and recovery using AI planning.",
+    },
+    {
+      title: "Burnout Detection",
+      desc: "AI predicts overtraining and burnout risk before performance drops.",
+    },
+    {
+      title: "AI Coach",
+      desc: "Chat with an intelligent assistant for motivation, planning, and performance advice.",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-black text-white font-sans">
+      {/* Hero Section */}
+      <section className="px-8 py-20 text-center bg-gradient-to-b from-zinc-900 to-black">
+        <h1 className="text-5xl md:text-7xl font-bold mb-6">
+          AthleteOS AI
+        </h1>
+        <p className="text-xl text-zinc-300 max-w-3xl mx-auto mb-8">
+          An AI-powered operating system for athletes that manages workouts,
+          recovery, meals, productivity, sleep, and performance.
+        </p>
+
+        <div className="flex flex-wrap justify-center gap-4">
+          <button className="bg-white text-black px-6 py-3 rounded-2xl font-semibold hover:scale-105 transition">
+            Get Started
+          </button>
+
+          <button className="border border-white px-6 py-3 rounded-2xl hover:bg-white hover:text-black transition">
+            Learn More
+          </button>
+        </div>
+      </section>
+
+      {/* Dashboard Preview */}
+      <section className="px-8 py-16 max-w-6xl mx-auto">
+        <h2 className="text-4xl font-bold mb-10 text-center">
+          Smart Athlete Dashboard
+        </h2>
+
+        <div className="grid md:grid-cols-3 gap-6">
+          <div className="bg-zinc-900 p-6 rounded-3xl shadow-xl">
+            <h3 className="text-2xl font-semibold mb-3">Recovery Score</h3>
+            <p className="text-6xl font-bold text-green-400">87%</p>
+            <p className="text-zinc-400 mt-3">
+              Your body is ready for high-intensity training today.
+            </p>
+          </div>
+
+          <div className="bg-zinc-900 p-6 rounded-3xl shadow-xl">
+            <h3 className="text-2xl font-semibold mb-3">Today's WOD</h3>
+            <p className="text-zinc-300">
+              15-Min AMRAP
+              <br />
+              10 Pull-ups
+              <br />
+              15 Wall Balls
+              <br />
+              20 Double Unders
+            </p>
+          </div>
+
+          <div className="bg-zinc-900 p-6 rounded-3xl shadow-xl">
+            <h3 className="text-2xl font-semibold mb-3">AI Suggestion</h3>
+            <p className="text-zinc-300">
+              You slept 5h yesterday. Reduce workout intensity by 15% and
+              prioritize hydration.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Features */}
+      <section className="px-8 py-16 bg-zinc-950">
+        <h2 className="text-4xl font-bold text-center mb-12">
+          Main Features
+        </h2>
+
+        <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          {features.map((feature, index) => (
+            <div
+              key={index}
+              className="bg-zinc-900 p-6 rounded-3xl border border-zinc-800 hover:border-white transition"
+            >
+              <h3 className="text-2xl font-semibold mb-3">{feature.title}</h3>
+              <p className="text-zinc-400">{feature.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* AI Coach Section */}
+      <section className="px-8 py-20 text-center">
+        <h2 className="text-4xl font-bold mb-6">Meet Your AI Coach</h2>
+
+        <div className="max-w-3xl mx-auto bg-zinc-900 rounded-3xl p-8 shadow-2xl">
+          <div className="text-left space-y-4">
+            <div className="bg-zinc-800 p-4 rounded-2xl inline-block max-w-xl">
+              I feel exhausted today.
+            </div>
+
+            <div className="bg-white text-black p-4 rounded-2xl inline-block max-w-xl ml-auto block">
+              Based on your sleep and recovery score, I recommend a lighter
+              session with mobility work and Zone 2 cardio.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="text-center py-8 border-t border-zinc-800 text-zinc-500">
+        AthleteOS AI © 2026
+      </footer>
+    </div>
+  );
+}
